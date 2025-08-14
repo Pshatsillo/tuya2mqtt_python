@@ -1,0 +1,5 @@
+qprompt
+paho-mqtt == 1.6.1
+qrcode
+cryptography
+tuya-device-sharing-sdk
